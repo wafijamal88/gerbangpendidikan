@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bgBiz" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBF2FB"/>
+      <stop offset="100%" stop-color="#D5E2F2"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2D27C"/>
+      <stop offset="100%" stop-color="#C89B3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgBiz)"/>
+  <!-- Office glass backdrop -->
+  <rect x="40" y="30" width="560" height="230" rx="16" fill="#FFFFFF" fill-opacity="0.72"/>
+  <path d="M180 30V260M360 30V260" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Presentation screen / chart -->
+  <rect x="210" y="55" width="220" height="135" rx="12" fill="#0F284E"/>
+  <rect x="228" y="75" width="76" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="242" y="138" width="24" height="34" rx="4" fill="#3B82F6"/>
+  <rect x="280" y="120" width="24" height="52" rx="4" fill="#60A5FA"/>
+  <rect x="318" y="102" width="24" height="70" rx="4" fill="url(#goldBar)"/>
+  <rect x="356" y="86" width="24" height="86" rx="4" fill="#F5DC93"/>
+  <path d="M244 122L292 100L330 88L372 68" stroke="#F5DC93" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Table -->
+  <rect x="70" y="255" width="500" height="24" rx="12" fill="#1E3A5F"/>
+  <rect x="110" y="279" width="420" height="81" fill="#0F2447" fill-opacity="0.08"/>
+  <!-- Left professional -->
+  <circle cx="155" cy="150" r="32" fill="#E6C7B2"/>
+  <path d="M123 142C125 118 148 110 172 118C184 122 189 135 186 148C178 138 166 135 150 137C137 138 129 141 123 142Z" fill="#1E293B"/>
+  <path d="M106 255C110 205 130 188 155 188C180 188 200 205 204 255H106Z" fill="#133463"/>
+  <path d="M144 188L155 215L166 188H144Z" fill="#FFFFFF"/>
+  <!-- Right professional -->
+  <circle cx="485" cy="154" r="30" fill="#E6C7B2"/>
+  <path d="M453 158C453 128 470 114 490 118C508 122 518 138 516 168C506 146 492 140 475 142C462 144 456 150 453 158Z" fill="#D8B99B"/>
+  <path d="M438 255C442 206 462 190 485 190C508 190 528 206 532 255H438Z" fill="#2A4A7F"/>
+  <!-- Laptop & documents on desk -->
+  <rect x="260" y="218" width="110" height="37" rx="5" fill="#334155"/>
+  <rect x="242" y="250" width="146" height="6" rx="3" fill="#64748B"/>
+  <rect x="415" y="242" width="52" height="13" rx="3" fill="#FFFFFF"/>
+</svg>

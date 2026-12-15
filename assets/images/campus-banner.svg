@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="skyCampus" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E4B8A"/>
+      <stop offset="65%" stop-color="#255A9C"/>
+      <stop offset="100%" stop-color="#0D264D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#skyCampus)"/>
+  <!-- Modern university glass building -->
+  <rect x="40" y="72" width="300" height="210" rx="6" fill="#0B1F40" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="260" y="42" width="190" height="240" rx="6" fill="#133463" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Window grid -->
+  <g fill="#E0F2FE" fill-opacity="0.32">
+    <rect x="64" y="96" width="44" height="26" rx="3"/><rect x="122" y="96" width="44" height="26" rx="3"/><rect x="180" y="96" width="44" height="26" rx="3"/>
+    <rect x="64" y="136" width="44" height="26" rx="3"/><rect x="122" y="136" width="44" height="26" rx="3"/><rect x="180" y="136" width="44" height="26" rx="3"/>
+    <rect x="64" y="176" width="44" height="26" rx="3"/><rect x="122" y="176" width="44" height="26" rx="3"/><rect x="180" y="176" width="44" height="26" rx="3"/>
+    <rect x="284" y="68" width="60" height="30" rx="3"/><rect x="360" y="68" width="60" height="30" rx="3"/>
+    <rect x="284" y="112" width="60" height="30" rx="3"/><rect x="360" y="112" width="60" height="30" rx="3"/>
+    <rect x="284" y="156" width="60" height="30" rx="3"/><rect x="360" y="156" width="60" height="30" rx="3"/>
+    <rect x="284" y="200" width="60" height="30" rx="3"/><rect x="360" y="200" width="60" height="30" rx="3"/>
+  </g>
+  <!-- Lawn & trees -->
+  <rect y="272" width="800" height="48" fill="#0E3A3C"/>
+  <circle cx="95" cy="246" r="34" fill="#15803D" fill-opacity="0.65"/>
+  <circle cx="485" cy="242" r="38" fill="#16A34A" fill-opacity="0.55"/>
+</svg>
