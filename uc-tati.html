@@ -86,7 +86,34 @@
     <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
       <a href="index.html" class="mobile-link">Home</a>
       <a href="tentang-kami.html" class="mobile-link">Tentang Kami</a>
-      <a href="uc-tati.html" class="mobile-link">University College TATI (UC TATI)</a>
+
+      <div class="mobile-dropdown">
+        <button type="button" class="mobile-link mobile-dropdown-trigger" aria-expanded="false">
+          <span>Program Pengajian</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="mobile-dropdown-menu" hidden>
+          <a href="index.html#program">Semua Program</a>
+          <a href="#bidang-pengajian" data-uctati-tab="Asasi">Asasi UC TATI</a>
+          <a href="#bidang-pengajian" data-uctati-tab="Diploma">Diploma UC TATI</a>
+          <a href="#bidang-pengajian" data-uctati-tab="Ijazah Sarjana Muda">Ijazah Sarjana Muda UC TATI</a>
+        </div>
+      </div>
+
+      <div class="mobile-dropdown">
+        <button type="button" class="mobile-link mobile-dropdown-trigger" aria-expanded="false">
+          <span>Institusi (IPTS)</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="mobile-dropdown-menu" hidden>
+          <a href="uc-tati.html" class="dropdown-active">University College TATI (UC TATI)</a>
+          <a href="index.html#rakan-ipts">UCSI College</a>
+          <a href="index.html#rakan-ipts">Multimedia University (MMU)</a>
+          <a href="index.html#rakan-ipts">INTI International University</a>
+          <a href="index.html#rakan-ipts">Taylor's University</a>
+        </div>
+      </div>
+
       <a href="#bidang-pengajian" class="mobile-link">Bidang Pengajian Ditawarkan</a>
       <a href="#kelebihan-pengajian" class="mobile-link">Kelebihan Pengajian</a>
       <a href="#hubungi-uctati" class="mobile-link">Maklumat Permohonan</a>

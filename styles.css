@@ -340,6 +340,8 @@ button {
   padding: 14px 24px 20px;
   background: var(--navy-950);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
+  max-height: calc(100vh - 70px);
+  overflow-y: auto;
 }
 
 .mobile-drawer.open {
@@ -351,6 +353,66 @@ button {
   padding: 10px 4px;
   font-weight: 600;
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mobile-dropdown {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mobile-dropdown-trigger {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-size: 1rem;
+  font-family: var(--font-heading);
+}
+
+.mobile-dropdown-trigger .chevron {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.18s ease;
+}
+
+.mobile-dropdown.open .mobile-dropdown-trigger {
+  color: var(--gold-400);
+}
+
+.mobile-dropdown.open .mobile-dropdown-trigger .chevron {
+  transform: rotate(180deg);
+}
+
+.mobile-dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0 10px 14px;
+  margin-left: 4px;
+  border-left: 2px solid rgba(229, 190, 99, 0.45);
+}
+
+.mobile-dropdown-menu[hidden] {
+  display: none !important;
+}
+
+.mobile-dropdown-menu a {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 7px 8px;
+  border-radius: 6px;
+}
+
+.mobile-dropdown-menu a:hover,
+.mobile-dropdown-menu a.dropdown-active {
+  color: var(--gold-300);
+  background: rgba(255, 255, 255, 0.06);
 }
 
 .mobile-cta {

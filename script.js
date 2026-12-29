@@ -19,12 +19,23 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalBody = document.getElementById("modalBody");
   const closeModalBtn = document.getElementById("closeModalBtn");
 
-  // 1. Mobile navigation toggle
+  // 1. Mobile navigation & dropdown toggles
   if (mobileMenuBtn && mobileDrawer) {
     mobileMenuBtn.addEventListener("click", () => {
       const isOpen = mobileDrawer.classList.toggle("open");
       mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
       mobileDrawer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    mobileDrawer.querySelectorAll(".mobile-dropdown-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const parent = trigger.closest(".mobile-dropdown");
+        const menu = parent ? parent.querySelector(".mobile-dropdown-menu") : null;
+        if (!parent || !menu) return;
+        const isExpanded = parent.classList.toggle("open");
+        trigger.setAttribute("aria-expanded", String(isExpanded));
+        menu.hidden = !isExpanded;
+      });
     });
 
     mobileDrawer.querySelectorAll("a").forEach((link) => {
