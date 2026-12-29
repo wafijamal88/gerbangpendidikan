@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UC TATI — University College TATI | Pusat Pendidikan Malaysia</title>
+  <meta name="description" content="Jom sambung pengajian di University College TATI (UC TATI), Teluk Kalong, Kemaman, Terengganu. Pengambilan Pelajar Sesi 2027 bagi program Asasi, Diploma dan Ijazah Sarjana Muda melalui Pusat Pendidikan Malaysia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Mona+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="ppm.edu.my Utama">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="url(#goldGrad)" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M11 17.5V26.5C11 26.5 15.5 30.5 22 30.5C28.5 30.5 33 26.5 33 26.5V17.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M38 14.5V22" stroke="#E6C265" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="38" cy="23.5" r="1.8" fill="#E6C265"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="3" y1="4" x2="41" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5DC93"/>
+                <stop offset="1" stop-color="#C89B3C"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ppm.edu.my</span>
+          <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#tentang-kami" class="nav-link">Tentang Kami</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+            Program Pengajian
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="index.html#program">Semua Program</a>
+            <a href="#bidang-pengajian" data-uctati-tab="Asasi">Asasi UC TATI</a>
+            <a href="#bidang-pengajian" data-uctati-tab="Diploma">Diploma UC TATI</a>
+            <a href="#bidang-pengajian" data-uctati-tab="Ijazah Sarjana Muda">Ijazah Sarjana Muda UC TATI</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link active dropdown-trigger" aria-expanded="false">
+            Institusi (IPTS)
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="uc-tati.html" class="dropdown-active">University College TATI (UC TATI)</a>
+            <a href="index.html#rakan-ipts">UCSI College</a>
+            <a href="index.html#rakan-ipts">Multimedia University (MMU)</a>
+            <a href="index.html#rakan-ipts">INTI International University</a>
+            <a href="index.html#rakan-ipts">Taylor's University</a>
+          </div>
+        </div>
+
+        <a href="index.html#cara-memohon" class="nav-link">Cara Memohon</a>
+        <a href="index.html#testimoni" class="nav-link">Testimoni</a>
+        <a href="#hubungi-uctati" class="nav-link">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#daftar-uctati" class="btn btn-gold btn-sm nav-cta">
+          <svg viewBox="0 0 18 18" fill="none"><path d="M9 9.5C11.0711 9.5 12.75 7.82107 12.75 5.75C12.75 3.67893 11.0711 2 9 2C6.92893 2 5.25 3.67893 5.25 5.75C5.25 7.82107 6.92893 9.5 9 9.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M3 15.5C3.55 12.85 5.95 11.5 9 11.5C12.05 11.5 14.45 12.85 15 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Daftar Minat
+        </a>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="uc-tati.html" class="mobile-link">University College TATI (UC TATI)</a>
+      <a href="#bidang-pengajian" class="mobile-link">Bidang Pengajian Ditawarkan</a>
+      <a href="#kelebihan-pengajian" class="mobile-link">Kelebihan Pengajian</a>
+      <a href="#hubungi-uctati" class="mobile-link">Maklumat Permohonan</a>
+      <a href="#daftar-uctati" class="btn btn-gold mobile-cta">Daftar Minat Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= UC TATI HERO ================= -->
+    <section class="hero uctati-hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container uctati-hero-grid">
+        <div class="uctati-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="index.html#rakan-ipts">Institusi (IPTS)</a>
+            <span>›</span>
+            <strong>University College TATI (UC TATI)</strong>
+          </nav>
+
+          <div class="uctati-brand-strip">
+            <div class="uctati-logo-pill">
+              <img src="assets/images/logo-uctati.png" alt="Logo University College TATI" />
+            </div>
+            <div>
+              <div class="uctati-kicker">UC TATI • UNIVERSITY COLLEGE TATI</div>
+              <div class="uctati-location">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M8 14C8 14 12.5 10 12.5 6.5C12.5 4.01 10.49 2 8 2C5.51 2 3.5 4.01 3.5 6.5C3.5 10 8 14 8 14Z" stroke="#E5BE63" stroke-width="1.4"/><circle cx="8" cy="6.5" r="1.6" stroke="#E5BE63" stroke-width="1.4"/></svg>
+                Teluk Kalong, Kemaman, Terengganu
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-badge uctati-intake-badge">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 3L2 7L10 11L18 7L10 3Z" fill="#E8C367"/><path d="M5 9V14C5 14 7 16 10 16C13 16 15 14 15 14V9" stroke="#E8C367" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>Pengambilan Pelajar Sesi 2027 Kini Dibuka!</span>
+          </div>
+
+          <h1 class="hero-title uctati-title">
+            Jom Sambung Pengajian di <span class="text-gold">UC TATI</span>
+          </h1>
+
+          <p class="hero-desc uctati-subtitle">
+            Bina masa depan anda dalam bidang teknologi, kejuruteraan dan kemahiran profesional melalui pendidikan berorientasikan industri.
+          </p>
+
+          <div class="uctati-eligibility-banner">
+            <span class="elig-icon" aria-hidden="true">🎓</span>
+            <span>Terbuka kepada lepasan <strong>SPM, STPM, STAM, Matrikulasi, Asasi, Diploma</strong> dan kelayakan setaraf.</span>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#bidang-pengajian" class="btn btn-gold btn-lg">
+              Lihat 27 Bidang Pengajian
+              <span class="btn-arrow">›</span>
+            </a>
+            <a href="https://wa.me/60123041979?text=Saya%20berminat%20untuk%20memohon%20pengajian%20di%20UC%20TATI%20Sesi%202027" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+              WhatsApp 012-304 1979
+            </a>
+          </div>
+        </div>
+
+        <!-- UC TATI Registration Form Card -->
+        <aside class="hero-form-card" id="daftar-uctati" aria-labelledby="uctatiFormTitle">
+          <div class="form-card-header">
+            <div class="form-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <rect x="6" y="5" width="16" height="22" rx="2.5" stroke="#0F294D" stroke-width="2" fill="#FFFDF7"/>
+                <path d="M10 11H18M10 15H18M10 19H14" stroke="#0F294D" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M21 15L26 10L28 12L23 17L20 18L21 15Z" fill="#D4A647" stroke="#0F294D" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h2 id="uctatiFormTitle">Daftar Minat Sekarang!</h2>
+              <p>Permohonan rasmi UC TATI Sesi 2027 melalui Pusat Pendidikan Malaysia (PPM).</p>
+            </div>
+          </div>
+
+          <form id="uctatiForm" class="interest-form" novalidate>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 15C4 12.2 6.2 11 9 11C11.8 11 14 12.2 14.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <input type="text" id="uctatiName" placeholder="Nama Penuh *" required autocomplete="name" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M4.2 3.2H6.8L8 6.4L6.3 7.6C7.1 9.2 8.4 10.5 10 11.3L11.2 9.6L14.4 10.8V13.4C14.4 14.2 13.7 14.8 12.9 14.7C7.6 14.3 3.3 10 2.9 4.7C2.8 3.9 3.4 3.2 4.2 3.2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </span>
+              <input type="tel" id="uctatiPhone" placeholder="No. Telefon / WhatsApp (cth: 012-3041979) *" required autocomplete="tel" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M9 3L2 6.5L9 10L16 6.5L9 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 8V12.2C4.5 12.2 6.5 14 9 14C11.5 14 13.5 12.2 13.5 12.2V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="uctatiQual">
+                <option value="">Kelayakan Tertinggi</option>
+                <option value="SPM">Lepasan SPM</option>
+                <option value="STPM">Lepasan STPM</option>
+                <option value="STAM">Lepasan STAM</option>
+                <option value="Matrikulasi">Lepasan Matrikulasi</option>
+                <option value="Asasi">Lepasan Asasi</option>
+                <option value="Diploma">Lepasan Diploma</option>
+                <option value="Setaraf">Kelayakan Setaraf</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><rect x="3" y="3.5" width="12" height="11" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6 7H12M6 10H12M6 13H9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="uctatiLevel">
+                <option value="">Peringkat Pengajian</option>
+                <option value="Asasi">Asasi (2 Program)</option>
+                <option value="Diploma">Diploma (14 Program)</option>
+                <option value="Ijazah Sarjana Muda">Ijazah Sarjana Muda (11 Program)</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M3 4.5H15M3 9H15M3 13.5H10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="uctatiProgram">
+                <option value="">Pilih Bidang Pengajian UC TATI</option>
+              </select>
+            </div>
+
+            <div id="uctatiFormError" class="form-error" role="alert" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-gold btn-submit">
+              <svg viewBox="0 0 18 18" fill="none"><path d="M15.5 2.5L8.5 9.5M15.5 2.5L11 15.5L8.5 9.5L2.5 7L15.5 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              Hantar Permohonan UC TATI
+            </button>
+
+            <p class="form-privacy">
+              <svg viewBox="0 0 14 14" fill="none"><rect x="3" y="6.5" width="8" height="5.5" rx="1.2" stroke="currentColor" stroke-width="1.2"/><path d="M4.8 6.5V4.8C4.8 3.6 5.8 2.6 7 2.6C8.2 2.6 9.2 3.6 9.2 4.8V6.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              Dikendalikan oleh Pusat Pendidikan Malaysia (PPM) &amp; Koperasi Peribumi Kelantan Berhad.
+            </p>
+          </form>
+
+          <div id="uctatiFormSuccess" class="form-success" hidden>
+            <div class="success-badge">
+              <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" fill="#E8F8EF" stroke="#16A34A" stroke-width="2"/><path d="M8.5 14.5L12.2 18.2L19.5 10.5" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Permohonan Minat Direkodkan!</h3>
+            <p id="uctatiSuccessSummary"></p>
+            <div class="ref-box">
+              <span>No. Rujukan:</span>
+              <strong id="uctatiRefNumber">UCTATI-2027-1024</strong>
+            </div>
+            <div class="uctati-success-actions">
+              <a id="uctatiWaLink" href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Teruskan ke WhatsApp</a>
+              <button type="button" id="uctatiResetBtn" class="btn btn-outline-navy btn-sm">Mohon Lagi</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= BIDANG PENGAJIAN DITAWARKAN ================= -->
+    <section class="uctati-programs-section" id="bidang-pengajian">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Bidang Pengajian Ditawarkan</h2>
+            <p class="section-subtitle">Senarai rasmi program Asasi, Diploma dan Ijazah Sarjana Muda di University College TATI (UC TATI).</p>
+          </div>
+          <div class="filter-pills" id="uctatiFilterPills">
+            <button type="button" class="filter-pill active" data-uctati-filter="Semua">Semua (27)</button>
+            <button type="button" class="filter-pill" data-uctati-filter="Asasi">Asasi (2)</button>
+            <button type="button" class="filter-pill" data-uctati-filter="Diploma">Diploma (14)</button>
+            <button type="button" class="filter-pill" data-uctati-filter="Ijazah Sarjana Muda">Ijazah Sarjana Muda (11)</button>
+          </div>
+        </div>
+
+        <div class="uctati-catalog-grid">
+          <!-- ASASI -->
+          <article class="uctati-cat-card" data-category="Asasi">
+            <div class="uctati-cat-head asasi">
+              <span class="cat-badge">ASASI</span>
+              <h3>Program Asasi</h3>
+              <span class="cat-count">2 Program</span>
+            </div>
+            <ul class="uctati-prog-list" id="listAsasi"></ul>
+          </article>
+
+          <!-- DIPLOMA -->
+          <article class="uctati-cat-card" data-category="Diploma">
+            <div class="uctati-cat-head diploma">
+              <span class="cat-badge">DIPLOMA</span>
+              <h3>Program Diploma</h3>
+              <span class="cat-count">14 Program</span>
+            </div>
+            <ul class="uctati-prog-list" id="listDiploma"></ul>
+          </article>
+
+          <!-- IJAZAH SARJANA MUDA -->
+          <article class="uctati-cat-card" data-category="Ijazah Sarjana Muda">
+            <div class="uctati-cat-head degree">
+              <span class="cat-badge">IJAZAH SARJANA MUDA</span>
+              <h3>Program Ijazah Sarjana Muda</h3>
+              <span class="cat-count">11 Program</span>
+            </div>
+            <ul class="uctati-prog-list" id="listDegree"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KELEBIHAN PENGAJIAN & POSTER ================= -->
+    <section class="uctati-benefits-section" id="kelebihan-pengajian">
+      <div class="container uctati-benefits-grid">
+        <div class="split-panel">
+          <h2 class="section-title">Kelebihan Pengajian di UC TATI</h2>
+          <p class="section-subtitle">Pendidikan tinggi berteraskan kemahiran industri, TVET dan akreditasi MQA.</p>
+
+          <div class="uctati-benefits-list">
+            <div class="benefit-row">
+              <span class="benefit-icon">⚙️</span>
+              <div>
+                <h3>Pendidikan berorientasikan TVET dan industri</h3>
+                <p>Kurikulum yang selari dengan keperluan sebenar sektor teknologi dan kejuruteraan.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-icon">📖</span>
+              <div>
+                <h3>Pembelajaran teori dan praktikal</h3>
+                <p>Gabungan kuliah akademik dan latihan bengkel serta makmal teknikal yang lengkap.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-icon">👥</span>
+              <div>
+                <h3>Peluang latihan industri</h3>
+                <p>Pendedahan awal kepada persekitaran kerja sebenar bersama rakan industri.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-icon">📈</span>
+              <div>
+                <h3>Laluan kerjaya dalam pelbagai sektor</h3>
+                <p>Prospek kerjaya luas dalam kejuruteraan, automasi, IT, reka bentuk grafik dan pengurusan.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-icon">✅</span>
+              <div>
+                <h3>Program dengan akreditasi penuh atau sementara MQA</h3>
+                <p>Setiap program diiktiraf oleh Agensi Kelayakan Malaysia (MQA) untuk laluan kerjaya dan pembiayaan.</p>
+              </div>
+            </div>
+
+            <div class="benefit-row">
+              <span class="benefit-icon">🎧</span>
+              <div>
+                <h3>Semakan kelayakan dan bantuan permohonan pengajian</h3>
+                <p>Bimbingan percuma daripada kaunselor Pusat Pendidikan Malaysia (PPM) dari awal hingga daftar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Poster & Official Details -->
+        <div class="split-panel uctati-poster-panel" id="hubungi-uctati">
+          <h2 class="section-title">Poster &amp; Maklumat Rasmi</h2>
+          <p class="section-subtitle">Klik gambar poster untuk paparan penuh.</p>
+
+          <button type="button" class="poster-frame-btn" id="openPosterModalBtn" aria-label="Besarkan poster UC TATI">
+            <img src="assets/images/uctati-poster.jpg" alt="Poster Pengambilan Pelajar Sesi 2027 University College TATI" />
+          </button>
+
+          <div class="uctati-contact-card">
+            <div class="uc-contact-row">
+              <strong>Permohonan melalui:</strong>
+              <span>Pusat Pendidikan Malaysia (PPM)</span>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Telefon / WhatsApp:</strong>
+              <a href="tel:+60123041979">012-304 1979</a>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Laman Web:</strong>
+              <a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Facebook:</strong>
+              <span>Pusat Pendidikan Malaysia</span>
+            </div>
+            <div class="uc-coop-box">
+              <strong>KOPERASI PERIBUMI KELANTAN BERHAD</strong>
+              <span>No. Pendaftaran: <code>202461501103</code></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOTTOM CTA BANNER ================= -->
+    <section class="cta-banner">
+      <div class="cta-campus-bg" aria-hidden="true">
+        <img src="assets/images/campus-banner.svg" alt="" />
+        <div class="cta-campus-overlay"></div>
+      </div>
+      <div class="container cta-inner">
+        <div class="cta-cap-motif" aria-hidden="true">
+          <svg viewBox="0 0 80 68" fill="none">
+            <path d="M40 8L6 23L40 38L74 23L40 8Z" fill="#E6C265" fill-opacity="0.92"/>
+            <path d="M20 31V47C20 47 28 54 40 54C52 54 60 47 60 47V31" stroke="#F6DF9C" stroke-width="3" stroke-linecap="round"/>
+            <path d="M68 26V44" stroke="#E6C265" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="68" cy="47" r="3.5" fill="#E6C265"/>
+          </svg>
+        </div>
+
+        <div class="cta-copy">
+          <h2>Berminat Menyertai UC TATI Sesi 2027?</h2>
+          <p>Dapatkan semakan kelayakan percuma dan bantuan permohonan pengajian melalui Pusat Pendidikan Malaysia (PPM).</p>
+        </div>
+
+        <div class="cta-actions">
+          <a href="#daftar-uctati" class="btn btn-gold btn-lg">
+            Daftar Minat Sekarang <span class="btn-arrow">›</span>
+          </a>
+          <a href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            WhatsApp 012-304 1979
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 44 40" fill="none">
+              <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="#E6C265" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+              <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="#E6C265" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">ppm.edu.my</span>
+            <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mengenai Kami</h4>
+        <ul>
+          <li><a href="index.html#tentang-kami">Tentang Kami</a></li>
+          <li><a href="index.html#rakan-ipts">Rakan IPTS</a></li>
+          <li><a href="uc-tati.html">UC TATI</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program UC TATI</h4>
+        <ul>
+          <li><a href="#bidang-pengajian" data-uctati-tab="Asasi">Asasi (2)</a></li>
+          <li><a href="#bidang-pengajian" data-uctati-tab="Diploma">Diploma (14)</a></li>
+          <li><a href="#bidang-pengajian" data-uctati-tab="Ijazah Sarjana Muda">Ijazah Sarjana Muda (11)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="index.html#cara-memohon">Cara Memohon</a></li>
+          <li><a href="#daftar-uctati">Semakan Kelayakan</a></li>
+          <li><a href="#hubungi-uctati">Hubungi Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="contact-list">
+          <li><span class="c-icon">📞</span><a href="tel:+60123041979">012-304 1979</a></li>
+          <li><span class="c-icon">🌐</span><a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a></li>
+          <li><span class="c-icon">📍</span><span>Kemaman, Terengganu</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pengurusan</h4>
+        <p class="footer-coop">Koperasi Peribumi Kelantan Berhad<br /><small>No. Pendaftaran: 202461501103</small></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Pusat Pendidikan Malaysia (ppm.edu.my). Hak Cipta Terpelihara.</p>
+        <div class="footer-legal">
+          <a href="index.html">Laman Utama</a>
+          <span>|</span>
+          <a href="#top">Kembali ke Atas</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Poster Lightbox Modal -->
+  <div class="modal-backdrop" id="posterModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-poster-dialog" role="dialog" aria-modal="true" aria-label="Poster Rasmi UC TATI">
+      <button type="button" class="modal-close" id="closePosterModalBtn" aria-label="Tutup">✕</button>
+      <img src="assets/images/uctati-poster.jpg" alt="Poster Penuh Pengambilan Pelajar Sesi 2027 UC TATI" />
+    </div>
+  </div>
+
+  <script src="uctati.js"></script>
+</body>
+</html>
