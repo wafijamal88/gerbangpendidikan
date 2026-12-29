@@ -251,10 +251,11 @@ document.addEventListener("DOMContentLoaded", () => {
         <h3 id="modalTitle">Senarai Rakan IPTS ppm.edu.my</h3>
         <p>Semua institusi rakan kerjasama diiktiraf oleh Kementerian Pendidikan Tinggi (KPT) dan Agensi Kelayakan Malaysia (MQA).</p>
         <ul class="modal-list">
+          <li><strong>University College TATI (UC TATI)</strong> — Teluk Kalong, Kemaman, Terengganu (<a href="uc-tati.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Info &amp; Program</a>)</li>
+          <li><strong>Albukhary International University (AIU)</strong> — Alor Setar, Kedah Darul Aman (<a href="aiu.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Biasiswa &amp; Program</a>)</li>
           <li><strong>UCSI College</strong> — Kuala Lumpur &amp; Sarawak</li>
           <li><strong>Multimedia University (MMU)</strong> — Cyberjaya &amp; Melaka</li>
           <li><strong>INTI International University &amp; Colleges</strong> — Nilai, Subang &amp; Pulau Pinang</li>
-          <li><strong>University College TATI (UC TATI)</strong> — Teluk Kalong, Kemaman, Terengganu (<a href="uc-tati.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Info &amp; Program</a>)</li>
           <li><strong>Taylor's University</strong> — Subang Jaya</li>
           <li><strong>Kolej &amp; Universiti Swasta Pilihan Lain</strong> — Lembah Klang, Johor &amp; Utara</li>
         </ul>
