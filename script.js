@@ -1,3 +1,38 @@
+const PROGRAMS = [
+  // ASASI (2)
+  { level: "Asasi", name: "Kejuruteraan", fullName: "Asasi Kejuruteraan", duration: "1 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: true },
+  { level: "Asasi", name: "Teknologi Maklumat", fullName: "Asasi Teknologi Maklumat", duration: "1 Tahun", req: "SPM", img: "assets/images/prog-it.jpg", featured: true },
+
+  // DIPLOMA (14)
+  { level: "Diploma", name: "Teknologi Kejuruteraan Kimia", fullName: "Diploma Teknologi Kejuruteraan Kimia", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: true },
+  { level: "Diploma", name: "Teknologi Elektrik", fullName: "Diploma Teknologi Elektrik", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Teknologi Penyelenggaraan Automotif", fullName: "Diploma Teknologi Penyelenggaraan Automotif", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Teknologi Automasi Industri", fullName: "Diploma Teknologi Automasi Industri", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Teknologi Mekanikal Industri", fullName: "Diploma Teknologi Mekanikal Industri", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Teknologi Polimer Industri", fullName: "Diploma Teknologi Polimer Industri", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Teknologi Kejuruteraan (Ujian Tanpa Musnah)", fullName: "Diploma Teknologi Kejuruteraan (Ujian Tanpa Musnah)", duration: "2.5 - 3 Tahun", req: "SPM", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Diploma", name: "Sains Komputer", fullName: "Diploma Sains Komputer", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-it.jpg", featured: true },
+  { level: "Diploma", name: "Teknologi Maklumat", fullName: "Diploma Teknologi Maklumat", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-it.jpg", featured: false },
+  { level: "Diploma", name: "Reka Bentuk Grafik Digital", fullName: "Diploma Reka Bentuk Grafik Digital", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-multimedia.jpg", featured: true },
+  { level: "Diploma", name: "Pengurusan Teknologi Perakaunan", fullName: "Diploma Pengurusan Teknologi Perakaunan", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-accounting.jpg", featured: false },
+  { level: "Diploma", name: "Pengurusan Teknologi Keusahawanan", fullName: "Diploma Pengurusan Teknologi Keusahawanan", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-business.svg", featured: false },
+  { level: "Diploma", name: "Pendidikan Awal Kanak-Kanak", fullName: "Diploma Pendidikan Awal Kanak-Kanak", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-ece.svg", featured: false },
+  { level: "Diploma", name: "Rekreasi Sukan", fullName: "Diploma Rekreasi Sukan", duration: "2.5 Tahun", req: "SPM", img: "assets/images/prog-business.svg", featured: false },
+
+  // IJAZAH SARJANA MUDA (11)
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Kejuruteraan Kimia", fullName: "Ijazah Sarjana Muda Teknologi Kejuruteraan Kimia", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Kejuruteraan Elektrik", fullName: "Ijazah Sarjana Muda Teknologi Kejuruteraan Elektrik", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Kejuruteraan Mekatronik", fullName: "Ijazah Sarjana Muda Teknologi Kejuruteraan Mekatronik", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-engineering.jpg", featured: true },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Kejuruteraan Pembuatan", fullName: "Ijazah Sarjana Muda Teknologi Kejuruteraan Pembuatan", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Kejuruteraan Polimer", fullName: "Ijazah Sarjana Muda Teknologi Kejuruteraan Polimer", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-engineering.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Pengurusan Industri", fullName: "Ijazah Sarjana Muda Teknologi Pengurusan Industri", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-business.svg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Sains Komputer", fullName: "Ijazah Sarjana Muda Sains Komputer", duration: "3 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-it.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Rangkaian dan Keselamatan Komputer", fullName: "Ijazah Sarjana Muda Rangkaian dan Keselamatan Komputer", duration: "3 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-it.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Teknologi Maklumat dan Pengurusan Perniagaan", fullName: "Ijazah Sarjana Muda Teknologi Maklumat dan Pengurusan Perniagaan", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-accounting.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Reka Bentuk Grafik Digital", fullName: "Ijazah Sarjana Muda Reka Bentuk Grafik Digital", duration: "3 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-multimedia.jpg", featured: false },
+  { level: "Ijazah Sarjana Muda", name: "Pengurusan Perniagaan", fullName: "Ijazah Sarjana Muda Pengurusan Perniagaan", duration: "3 - 4 Tahun", req: "Asasi/STPM/Diploma", img: "assets/images/prog-business.svg", featured: false }
+];
+
 document.addEventListener("DOMContentLoaded", () => {
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const mobileDrawer = document.getElementById("mobileDrawer");
@@ -10,14 +45,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const programChoiceSelect = document.getElementById("programChoice");
   const fullNameInput = document.getElementById("fullName");
 
+  const programsGrid = document.getElementById("programsGrid");
   const toggleAllProgramsBtn = document.getElementById("toggleAllProgramsBtn");
-  const filterPillsWrap = document.getElementById("programFilterPills");
-  const extraProgramCards = document.querySelectorAll(".extra-program");
-  const allProgramCards = document.querySelectorAll(".program-card");
 
   const infoModal = document.getElementById("infoModal");
   const modalBody = document.getElementById("modalBody");
   const closeModalBtn = document.getElementById("closeModalBtn");
+
+  let activeLevel = "Semua";
+  let showAll = false;
+
+  function escapeHtml(str) {
+    return str
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  }
 
   // 1. Mobile navigation toggle
   if (mobileMenuBtn && mobileDrawer) {
@@ -36,100 +81,143 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 2. Program filtering & "Lihat Semua Program"
-  let expandedPrograms = false;
+  // 2. Populate form program dropdown (grouped by level or filtered by selected studyLevel)
+  function populateProgramSelect(filterLevel = "") {
+    if (!programChoiceSelect) return;
+    const prevValue = programChoiceSelect.value;
+    programChoiceSelect.innerHTML = '<option value="">Program Diminati</option>';
 
-  function applyProgramFilter(level) {
-    if (!expandedPrograms) {
-      expandedPrograms = true;
-      extraProgramCards.forEach((card) => (card.hidden = false));
-      if (filterPillsWrap) filterPillsWrap.hidden = false;
-      if (toggleAllProgramsBtn) toggleAllProgramsBtn.innerHTML = 'Tutup Senarai Penuh <span>‹</span>';
+    const levels = filterLevel ? [filterLevel] : ["Asasi", "Diploma", "Ijazah Sarjana Muda"];
+    levels.forEach((lvl) => {
+      const group = document.createElement("optgroup");
+      group.label = lvl.toUpperCase();
+      PROGRAMS.filter((p) => p.level === lvl).forEach((p) => {
+        const opt = document.createElement("option");
+        opt.value = p.fullName;
+        opt.textContent = filterLevel ? p.name : p.fullName;
+        group.appendChild(opt);
+      });
+      programChoiceSelect.appendChild(group);
+    });
+
+    if (prevValue && Array.from(programChoiceSelect.options).some((o) => o.value === prevValue)) {
+      programChoiceSelect.value = prevValue;
     }
+  }
+
+  if (studyLevelSelect) {
+    studyLevelSelect.addEventListener("change", () => {
+      populateProgramSelect(studyLevelSelect.value);
+    });
+  }
+
+  // 3. Render program cards & bind "Mohon Sekarang"
+  function renderPrograms() {
+    if (!programsGrid) return;
+
+    const visibleList = PROGRAMS.filter((p) => {
+      if (activeLevel !== "Semua") return p.level === activeLevel;
+      return showAll || p.featured;
+    });
+
+    programsGrid.innerHTML = visibleList
+      .map(
+        (p) => `
+          <article class="program-card" data-level="${escapeHtml(p.level)}" data-program="${escapeHtml(p.fullName)}">
+            <div class="program-thumb">
+              <span class="program-level-badge">${escapeHtml(p.level === "Ijazah Sarjana Muda" ? "Ijazah" : p.level)}</span>
+              <img src="${escapeHtml(p.img)}" alt="${escapeHtml(p.fullName)}" loading="lazy" />
+            </div>
+            <div class="program-body">
+              <h3>${escapeHtml(p.name)}</h3>
+              <ul class="program-meta">
+                <li>
+                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
+                  <span><strong>Tempoh:</strong> ${escapeHtml(p.duration)}</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
+                  <span><strong>Kelayakan:</strong> ${escapeHtml(p.req)}</span>
+                </li>
+              </ul>
+              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
+            </div>
+          </article>
+        `
+      )
+      .join("");
 
     document.querySelectorAll(".filter-pill").forEach((pill) => {
-      pill.classList.toggle("active", pill.dataset.filter === level);
+      pill.classList.toggle("active", pill.dataset.filter === activeLevel);
     });
 
-    allProgramCards.forEach((card) => {
-      if (level === "Semua" || card.dataset.level === level) {
-        card.hidden = false;
+    if (toggleAllProgramsBtn) {
+      if (activeLevel !== "Semua") {
+        toggleAllProgramsBtn.hidden = true;
       } else {
-        card.hidden = true;
+        toggleAllProgramsBtn.hidden = false;
+        toggleAllProgramsBtn.innerHTML = showAll
+          ? 'Tutup Senarai Penuh <span>‹</span>'
+          : `Lihat Semua ${PROGRAMS.length} Program <span>›</span>`;
       }
+    }
+
+    programsGrid.querySelectorAll(".apply-program-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".program-card");
+        if (!card) return;
+
+        const prog = card.dataset.program || "";
+        const level = card.dataset.level || "";
+
+        if (studyLevelSelect && level) {
+          studyLevelSelect.value = level;
+          populateProgramSelect(level);
+        }
+
+        if (programChoiceSelect && prog) {
+          programChoiceSelect.value = prog;
+        }
+
+        if (formSuccess && !formSuccess.hidden) {
+          formSuccess.hidden = true;
+          interestForm.hidden = false;
+        }
+
+        formCard.scrollIntoView({ behavior: "smooth", block: "center" });
+        formCard.classList.add("highlight-pulse");
+        setTimeout(() => {
+          formCard.classList.remove("highlight-pulse");
+          if (fullNameInput) fullNameInput.focus({ preventScroll: true });
+        }, 650);
+      });
     });
+  }
+
+  function applyProgramFilter(level) {
+    activeLevel = level || "Semua";
+    if (activeLevel === "Semua" && showAll === false) {
+      // Keep default featured view unless expanded via toggle button
+    }
+    renderPrograms();
   }
 
   if (toggleAllProgramsBtn) {
     toggleAllProgramsBtn.addEventListener("click", () => {
-      expandedPrograms = !expandedPrograms;
-      if (expandedPrograms) {
-        extraProgramCards.forEach((card) => (card.hidden = false));
-        if (filterPillsWrap) filterPillsWrap.hidden = false;
-        toggleAllProgramsBtn.innerHTML = 'Tutup Senarai Penuh <span>‹</span>';
-      } else {
-        extraProgramCards.forEach((card) => (card.hidden = true));
-        allProgramCards.forEach((card) => {
-          if (!card.classList.contains("extra-program")) card.hidden = false;
-        });
-        if (filterPillsWrap) filterPillsWrap.hidden = true;
-        document.querySelectorAll(".filter-pill").forEach((p) => {
-          p.classList.toggle("active", p.dataset.filter === "Semua");
-        });
-        toggleAllProgramsBtn.innerHTML = 'Lihat Semua Program <span>›</span>';
-      }
+      activeLevel = "Semua";
+      showAll = !showAll;
+      renderPrograms();
     });
   }
 
-  document.querySelectorAll(".filter-pill").forEach((pill) => {
-    pill.addEventListener("click", () => {
-      applyProgramFilter(pill.dataset.filter || "Semua");
-    });
-  });
-
   document.querySelectorAll("[data-filter]").forEach((el) => {
-    if (!el.classList.contains("filter-pill")) {
-      el.addEventListener("click", () => {
-        applyProgramFilter(el.dataset.filter || "Semua");
-      });
-    }
-  });
-
-  // 3. Program card "Mohon Sekarang" -> prefill form & scroll
-  document.querySelectorAll(".apply-program-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const card = btn.closest(".program-card");
-      if (!card) return;
-
-      const prog = card.dataset.program || "";
-      const level = card.dataset.level || "";
-
-      if (studyLevelSelect) {
-        if (level === "Diploma") studyLevelSelect.value = "Diploma";
-        else if (level === "Ijazah") studyLevelSelect.value = "Ijazah Sarjana Muda";
-        else if (level === "Asasi") studyLevelSelect.value = "Asasi / Foundation";
-      }
-
-      if (programChoiceSelect && prog) {
-        const match = Array.from(programChoiceSelect.options).find(
-          (opt) => opt.value.toLowerCase() === prog.toLowerCase()
-        );
-        if (match) programChoiceSelect.value = match.value;
-      }
-
-      if (formSuccess && !formSuccess.hidden) {
-        formSuccess.hidden = true;
-        interestForm.hidden = false;
-      }
-
-      formCard.scrollIntoView({ behavior: "smooth", block: "center" });
-      formCard.classList.add("highlight-pulse");
-      setTimeout(() => {
-        formCard.classList.remove("highlight-pulse");
-        if (fullNameInput) fullNameInput.focus({ preventScroll: true });
-      }, 650);
+    el.addEventListener("click", () => {
+      applyProgramFilter(el.dataset.filter || "Semua");
     });
   });
+
+  populateProgramSelect();
+  renderPrograms();
 
   // 4. Registration Form validation & submission
   if (interestForm) {
@@ -174,6 +262,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (resetFormBtn) {
     resetFormBtn.addEventListener("click", () => {
       interestForm.reset();
+      populateProgramSelect();
       formError.textContent = "";
       formSuccess.hidden = true;
       interestForm.hidden = false;
@@ -281,13 +370,4 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
-
-  function escapeHtml(str) {
-    return str
-      .replaceAll("&", "&amp;")
-      .replaceAll("<", "&lt;")
-      .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;")
-      .replaceAll("'", "&#39;");
-  }
 });

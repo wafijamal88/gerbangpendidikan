@@ -46,10 +46,10 @@
             <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="dropdown-menu">
-            <a href="#program" data-filter="Semua">Semua Program</a>
-            <a href="#program" data-filter="Diploma">Program Diploma</a>
-            <a href="#program" data-filter="Ijazah">Ijazah Sarjana Muda</a>
-            <a href="#program" data-filter="Asasi">Asasi &amp; Foundation</a>
+            <a href="#program" data-filter="Semua">Semua Program (27)</a>
+            <a href="#program" data-filter="Asasi">Asasi (2)</a>
+            <a href="#program" data-filter="Diploma">Diploma (14)</a>
+            <a href="#program" data-filter="Ijazah Sarjana Muda">Ijazah Sarjana Muda (11)</a>
           </div>
         </div>
 
@@ -238,10 +238,9 @@
               </span>
               <select id="studyLevel" name="studyLevel">
                 <option value="">Tahap Pengajian</option>
-                <option value="Asasi / Foundation">Asasi / Foundation</option>
+                <option value="Asasi">Asasi</option>
                 <option value="Diploma">Diploma</option>
                 <option value="Ijazah Sarjana Muda">Ijazah Sarjana Muda</option>
-                <option value="Pascasiswazah">Pascasiswazah</option>
               </select>
             </div>
 
@@ -251,15 +250,6 @@
               </span>
               <select id="programChoice" name="programChoice">
                 <option value="">Program Diminati</option>
-                <option value="Diploma Perniagaan">Diploma Perniagaan</option>
-                <option value="Diploma Teknologi Maklumat">Diploma Teknologi Maklumat</option>
-                <option value="Diploma Kejuruteraan">Diploma Kejuruteraan</option>
-                <option value="Ijazah Perakaunan">Ijazah Perakaunan</option>
-                <option value="Ijazah Multimedia">Ijazah Multimedia</option>
-                <option value="Ijazah Pendidikan Awal Kanak-Kanak">Ijazah Pendidikan Awal Kanak-Kanak</option>
-                <option value="Diploma Kejururawatan">Diploma Kejururawatan</option>
-                <option value="Ijazah Sains Komputer">Ijazah Sains Komputer</option>
-                <option value="Asasi Sains & Kejuruteraan">Asasi Sains &amp; Kejuruteraan</option>
               </select>
             </div>
 
@@ -375,210 +365,23 @@
       <div class="container">
         <div class="section-header-row">
           <div>
-            <h2 class="section-title">Program Pengajian Popular</h2>
-            <p class="section-subtitle">Terokai program yang mendapat permintaan tinggi di IPTS pilihan kami.</p>
+            <h2 class="section-title">Bidang Pengajian Ditawarkan</h2>
+            <p class="section-subtitle">Terokai program Asasi, Diploma dan Ijazah Sarjana Muda di IPTS pilihan kami.</p>
           </div>
           <div class="program-header-actions">
-            <div class="filter-pills" id="programFilterPills" hidden>
-              <button type="button" class="filter-pill active" data-filter="Semua">Semua</button>
-              <button type="button" class="filter-pill" data-filter="Diploma">Diploma</button>
-              <button type="button" class="filter-pill" data-filter="Ijazah">Ijazah</button>
-              <button type="button" class="filter-pill" data-filter="Asasi">Asasi</button>
+            <div class="filter-pills" id="programFilterPills">
+              <button type="button" class="filter-pill active" data-filter="Semua">Semua (27)</button>
+              <button type="button" class="filter-pill" data-filter="Asasi">Asasi (2)</button>
+              <button type="button" class="filter-pill" data-filter="Diploma">Diploma (14)</button>
+              <button type="button" class="filter-pill" data-filter="Ijazah Sarjana Muda">Ijazah Sarjana Muda (11)</button>
             </div>
             <button type="button" id="toggleAllProgramsBtn" class="link-gold-btn">
-              Lihat Semua Program <span>›</span>
+              Lihat Semua 27 Program <span>›</span>
             </button>
           </div>
         </div>
 
-        <div class="programs-grid" id="programsGrid">
-          <!-- Card 1 -->
-          <article class="program-card" data-level="Diploma" data-program="Diploma Perniagaan">
-            <div class="program-thumb">
-              <img src="assets/images/prog-business.svg" alt="Diploma Perniagaan" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Diploma Perniagaan</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 2.5 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> SPM</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="program-card" data-level="Diploma" data-program="Diploma Teknologi Maklumat">
-            <div class="program-thumb">
-              <img src="assets/images/prog-it.jpg" alt="Diploma Teknologi Maklumat" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Diploma Teknologi Maklumat</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 2.5 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> SPM</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="program-card" data-level="Diploma" data-program="Diploma Kejuruteraan">
-            <div class="program-thumb">
-              <img src="assets/images/prog-engineering.jpg" alt="Diploma Kejuruteraan" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Diploma Kejuruteraan</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 2.5 - 3 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> SPM</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="program-card" data-level="Ijazah" data-program="Ijazah Perakaunan">
-            <div class="program-thumb">
-              <img src="assets/images/prog-accounting.jpg" alt="Ijazah Perakaunan" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Ijazah Perakaunan</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 3 - 4 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> STPM/Diploma</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="program-card" data-level="Ijazah" data-program="Ijazah Multimedia">
-            <div class="program-thumb">
-              <img src="assets/images/prog-multimedia.jpg" alt="Ijazah Multimedia" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Ijazah Multimedia</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 3 - 4 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> STPM/Diploma</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="program-card" data-level="Ijazah" data-program="Ijazah Pendidikan Awal Kanak-Kanak">
-            <div class="program-thumb">
-              <img src="assets/images/prog-ece.svg" alt="Ijazah Pendidikan Awal Kanak-Kanak" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Ijazah Pendidikan Awal Kanak-Kanak</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 3 - 4 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> STPM/Diploma</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <!-- Extra Programs (shown when expanded/filtered) -->
-          <article class="program-card extra-program" data-level="Diploma" data-program="Diploma Kejururawatan" hidden>
-            <div class="program-thumb">
-              <img src="assets/images/prog-ece.svg" alt="Diploma Kejururawatan" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Diploma Kejururawatan</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 3 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> SPM (5 Kredit)</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <article class="program-card extra-program" data-level="Ijazah" data-program="Ijazah Sains Komputer" hidden>
-            <div class="program-thumb">
-              <img src="assets/images/prog-it.jpg" alt="Ijazah Sains Komputer" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Ijazah Sains Komputer</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 3 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> Asasi/STPM/Diploma</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-
-          <article class="program-card extra-program" data-level="Asasi" data-program="Asasi Sains &amp; Kejuruteraan" hidden>
-            <div class="program-thumb">
-              <img src="assets/images/prog-engineering.jpg" alt="Asasi Sains &amp; Kejuruteraan" loading="lazy" />
-            </div>
-            <div class="program-body">
-              <h3>Asasi Sains &amp; Kejuruteraan</h3>
-              <ul class="program-meta">
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#C89B3C" stroke-width="1.4"/><path d="M8 4.8V8.2L10.3 9.5" stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/></svg>
-                  <span><strong>Tempoh:</strong> 1 Tahun</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" fill="none"><path d="M8 3L2 6L8 9L14 6L8 3Z" stroke="#C89B3C" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 7.5V11C4.5 11 6 12.5 8 12.5C10 12.5 11.5 11 11.5 11V7.5" stroke="#C89B3C" stroke-width="1.4"/></svg>
-                  <span><strong>Kelayakan:</strong> SPM (5 Kredit)</span>
-                </li>
-              </ul>
-              <button type="button" class="btn btn-gold-soft apply-program-btn">Mohon Sekarang</button>
-            </div>
-          </article>
-        </div>
+        <div class="programs-grid" id="programsGrid"></div>
       </div>
     </section>
 
@@ -839,9 +642,9 @@
       <div class="footer-col">
         <h4>Program</h4>
         <ul>
+          <li><a href="#program" data-filter="Asasi">Asasi</a></li>
           <li><a href="#program" data-filter="Diploma">Diploma</a></li>
-          <li><a href="#program" data-filter="Ijazah">Ijazah Sarjana Muda</a></li>
-          <li><a href="#program" data-filter="Asasi">Asasi &amp; Pascasiswazah</a></li>
+          <li><a href="#program" data-filter="Ijazah Sarjana Muda">Ijazah Sarjana Muda</a></li>
         </ul>
       </div>
 
