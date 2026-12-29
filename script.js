@@ -240,11 +240,11 @@ document.addEventListener("DOMContentLoaded", () => {
         <h3 id="modalTitle">Senarai Rakan IPTS ppm.edu.my</h3>
         <p>Semua institusi rakan kerjasama diiktiraf oleh Kementerian Pendidikan Tinggi (KPT) dan Agensi Kelayakan Malaysia (MQA).</p>
         <ul class="modal-list">
-          <li><strong>UCSI University</strong> — Kuala Lumpur &amp; Sarawak</li>
+          <li><strong>UCSI College</strong> — Kuala Lumpur &amp; Sarawak</li>
           <li><strong>Multimedia University (MMU)</strong> — Cyberjaya &amp; Melaka</li>
           <li><strong>INTI International University &amp; Colleges</strong> — Nilai, Subang &amp; Pulau Pinang</li>
-          <li><strong>SEGi University &amp; Colleges</strong> — Kota Damansara &amp; Subang Jaya</li>
-          <li><strong>Taylor's College</strong> — Subang Jaya</li>
+          <li><strong>University College TATI</strong> — Kemaman, Terengganu</li>
+          <li><strong>Taylor's University</strong> — Subang Jaya</li>
           <li><strong>Kolej &amp; Universiti Swasta Pilihan Lain</strong> — Lembah Klang, Johor &amp; Utara</li>
         </ul>
       `);
