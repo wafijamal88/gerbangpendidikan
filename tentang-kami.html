@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami — Pusat Pendidikan Malaysia (PPM) | Gerbang Pendidikan</title>
+  <meta name="description" content="Pusat Pendidikan Malaysia (PPM) di bawah pengurusan Koperasi Peribumi Kelantan Berhad (KPKB) — Kesepaduan Pendidikan, Kemajuan Bersama. Satu Platform Pendidikan untuk Semua." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Mona+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="ppm.edu.my Utama">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="url(#goldGrad)" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M11 17.5V26.5C11 26.5 15.5 30.5 22 30.5C28.5 30.5 33 26.5 33 26.5V17.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M38 14.5V22" stroke="#E6C265" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="38" cy="23.5" r="1.8" fill="#E6C265"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="3" y1="4" x2="41" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5DC93"/>
+                <stop offset="1" stop-color="#C89B3C"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ppm.edu.my</span>
+          <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tentang-kami.html" class="nav-link active">Tentang Kami</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+            Program Pengajian
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="index.html#program">Semua Program</a>
+            <a href="index.html#program">Program Diploma</a>
+            <a href="index.html#program">Ijazah Sarjana Muda</a>
+            <a href="index.html#program">Asasi &amp; Foundation</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+            Institusi (IPTS)
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="uc-tati.html">University College TATI (UC TATI)</a>
+            <a href="index.html#rakan-ipts">UCSI College</a>
+            <a href="index.html#rakan-ipts">Multimedia University (MMU)</a>
+            <a href="index.html#rakan-ipts">INTI International University</a>
+            <a href="index.html#rakan-ipts">Taylor's University</a>
+          </div>
+        </div>
+
+        <a href="index.html#cara-memohon" class="nav-link">Cara Memohon</a>
+        <a href="index.html#testimoni" class="nav-link">Testimoni</a>
+        <a href="#hubungi-ppm" class="nav-link">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#daftar-minat" class="btn btn-gold btn-sm nav-cta">
+          <svg viewBox="0 0 18 18" fill="none"><path d="M9 9.5C11.0711 9.5 12.75 7.82107 12.75 5.75C12.75 3.67893 11.0711 2 9 2C6.92893 2 5.25 3.67893 5.25 5.75C5.25 7.82107 6.92893 9.5 9 9.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M3 15.5C3.55 12.85 5.95 11.5 9 11.5C12.05 11.5 14.45 12.85 15 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Daftar Sekarang
+        </a>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="tentang-kami.html" class="mobile-link">Tentang Kami</a>
+      <a href="index.html#program" class="mobile-link">Program Pengajian</a>
+      <a href="uc-tati.html" class="mobile-link">Institusi: UC TATI</a>
+      <a href="index.html#cara-memohon" class="mobile-link">Cara Memohon</a>
+      <a href="#hubungi-ppm" class="mobile-link">Hubungi Kami</a>
+      <a href="index.html#daftar-minat" class="btn btn-gold mobile-cta">Daftar Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ABOUT HERO ================= -->
+    <section class="hero about-hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container about-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <strong>Tentang Kami</strong>
+          </nav>
+
+          <div class="hero-badge">
+            <span>TENTANG KAMI • PUSAT PENDIDIKAN MALAYSIA (PPM)</span>
+          </div>
+
+          <h1 class="hero-title about-title">
+            Kesepaduan Pendidikan,<br />
+            <span class="text-gold">Kemajuan Bersama</span>
+          </h1>
+
+          <p class="about-tagline">Satu Platform Pendidikan untuk Semua</p>
+
+          <p class="hero-desc about-lead">
+            Inisiatif di bawah pengurusan <strong>Koperasi Peribumi Kelantan Berhad (KPKB)</strong> bagi membangunkan ekosistem pendidikan bersepadu melalui platform digital <strong>Gerbang Pendidikan</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#pengenalan" class="btn btn-gold btn-lg">
+              Ketahui Lebih Lanjut <span class="btn-arrow">›</span>
+            </a>
+            <a href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+              WhatsApp 012-304 1979
+            </a>
+          </div>
+        </div>
+
+        <aside class="about-summary-card" aria-label="Maklumat Rasmi PPM">
+          <div class="about-card-kicker">PENGURUSAN RASMI</div>
+          <h2>Pusat Pendidikan Malaysia (PPM)</h2>
+          <p class="about-card-motto">Kesepaduan Pendidikan, Kemajuan Bersama<br />Satu Platform Pendidikan untuk Semua</p>
+
+          <div class="about-card-meta">
+            <div>
+              <span>Platform Digital</span>
+              <a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a>
+            </div>
+            <div>
+              <span>Facebook</span>
+              <strong>Pusat Pendidikan Malaysia</strong>
+            </div>
+            <div>
+              <span>Telefon / WhatsApp</span>
+              <a href="tel:+60123041979">012-304 1979</a>
+            </div>
+          </div>
+
+          <div class="uc-coop-box">
+            <span>Di bawah pengurusan:</span>
+            <strong>Koperasi Peribumi Kelantan Berhad (KPKB)</strong>
+            <span>No. Pendaftaran: <code>202461501103</code></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= PENGENALAN, VISI & MISI ================= -->
+    <section class="about-section" id="pengenalan">
+      <div class="container about-intro-grid">
+        <article class="split-panel">
+          <h2 class="section-title">Pengenalan</h2>
+          <div class="about-prose">
+            <p>
+              <strong>Pusat Pendidikan Malaysia (PPM)</strong> merupakan sebuah inisiatif di bawah pengurusan <strong>Koperasi Peribumi Kelantan Berhad (KPKB)</strong> yang bermatlamat untuk membangunkan sebuah ekosistem pendidikan bersepadu melalui platform digital <strong>Gerbang Pendidikan</strong>.
+            </p>
+            <p>
+              Gerbang Pendidikan diwujudkan sebagai pusat sehenti yang berusaha menghimpunkan semua Institusi Pendidikan Tinggi Swasta (IPTS) berdaftar di Malaysia, merangkumi universiti, kolej universiti, kolej swasta serta institusi pendidikan dan latihan kemahiran yang berkaitan.
+            </p>
+            <p>
+              Platform ini berperanan menghubungkan institusi pendidikan dengan masyarakat melalui satu saluran yang sistematik, inklusif dan mudah diakses, tanpa mengira kaum, agama, usia, lokasi geografi atau latar belakang sosioekonomi.
+            </p>
+            <p>
+              Kami percaya bahawa pendidikan merupakan hak dan peluang yang sewajarnya dapat diakses oleh setiap lapisan masyarakat serta menjadi asas kepada pembangunan insan, kemajuan ekonomi dan kesejahteraan bersama.
+            </p>
+          </div>
+        </article>
+
+        <div class="about-vm-stack">
+          <article class="about-vision-card">
+            <span class="vm-pill">VISI</span>
+            <p>
+              Menjadi platform pendidikan bersepadu pilihan utama di Malaysia yang menghubungkan institusi pendidikan dengan masyarakat melalui sebuah ekosistem pendidikan yang inklusif, progresif dan mampan.
+            </p>
+          </article>
+
+          <article class="split-panel">
+            <span class="vm-pill dark">MISI</span>
+            <ul class="check-list about-check-list">
+              <li><span class="check-badge">✓</span> Menghimpunkan semua IPTS berdaftar di Malaysia dalam satu platform pendidikan bersepadu.</li>
+              <li><span class="check-badge">✓</span> Memperluas akses pendidikan kepada seluruh lapisan masyarakat.</li>
+              <li><span class="check-badge">✓</span> Menyediakan maklumat pendidikan yang tepat, telus dan sistematik.</li>
+              <li><span class="check-badge">✓</span> Mempermudah proses pencarian, pemilihan, permohonan dan kemasukan pelajar.</li>
+              <li><span class="check-badge">✓</span> Memperkukuh kerjasama strategik antara institusi pendidikan, koperasi, industri dan masyarakat.</li>
+              <li><span class="check-badge">✓</span> Menyokong pembangunan modal insan yang berpengetahuan, berkemahiran dan berdaya saing.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OBJEKTIF PENUBUHAN ================= -->
+    <section class="about-section alt-bg">
+      <div class="container">
+        <div class="about-heading-center">
+          <h2 class="section-title centered">Objektif Penubuhan</h2>
+        </div>
+
+        <div class="objectives-grid">
+          <div class="obj-card"><span class="obj-num">01</span><p>Membangunkan direktori institusi pendidikan tinggi swasta yang menyeluruh di Malaysia.</p></div>
+          <div class="obj-card"><span class="obj-num">02</span><p>Menyediakan pusat sehenti bagi mendapatkan maklumat program pengajian.</p></div>
+          <div class="obj-card"><span class="obj-num">03</span><p>Membantu masyarakat membuat perbandingan institusi, bidang pengajian, yuran dan syarat kemasukan.</p></div>
+          <div class="obj-card"><span class="obj-num">04</span><p>Memudahkan pengurusan permohonan dan pendaftaran pelajar.</p></div>
+          <div class="obj-card"><span class="obj-num">05</span><p>Membantu institusi pendidikan memperluas capaian promosi dan pengambilan pelajar.</p></div>
+          <div class="obj-card"><span class="obj-num">06</span><p>Meningkatkan kesedaran masyarakat terhadap peluang pendidikan dan pembangunan kerjaya.</p></div>
+          <div class="obj-card"><span class="obj-num">07</span><p>Mewujudkan jaringan kerjasama pendidikan yang memberikan manfaat kepada semua pihak.</p></div>
+          <div class="obj-card"><span class="obj-num">08</span><p>Menyokong transformasi digital dalam ekosistem pendidikan negara.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EKOSISTEM & PENGGUNA ================= -->
+    <section class="about-section">
+      <div class="container split-grid">
+        <article class="split-panel">
+          <h2 class="section-title">Ekosistem Gerbang Pendidikan</h2>
+          <p class="section-subtitle">Gerbang Pendidikan dibangunkan untuk menghubungkan pelbagai pihak berkepentingan dalam sektor pendidikan, antaranya:</p>
+
+          <ul class="pill-list">
+            <li>Universiti swasta.</li>
+            <li>Kolej universiti.</li>
+            <li>Kolej swasta.</li>
+            <li>Institusi pendidikan dan latihan teknikal dan vokasional (TVET).</li>
+            <li>Pusat latihan kemahiran.</li>
+            <li>Penyedia pembiayaan pendidikan.</li>
+            <li>Agensi kerajaan dan swasta.</li>
+            <li>Koperasi dan pertubuhan masyarakat.</li>
+            <li>Perunding pendidikan.</li>
+            <li>Pihak industri dan majikan.</li>
+            <li>Pelajar, ibu bapa dan penjaga.</li>
+          </ul>
+
+          <p class="about-note">
+            Melalui kesepaduan ini, Gerbang Pendidikan berusaha membentuk sebuah ekosistem yang memberikan manfaat bersama kepada institusi pendidikan, masyarakat dan sektor industri.
+          </p>
+        </article>
+
+        <article class="split-panel">
+          <h2 class="section-title">Siapa yang Boleh Menggunakan Platform Ini?</h2>
+          <p class="section-subtitle">Gerbang Pendidikan terbuka kepada semua, termasuk:</p>
+
+          <ul class="check-list about-check-list">
+            <li><span class="check-badge">✓</span> Lepasan SPM, STPM, STAM dan matrikulasi.</li>
+            <li><span class="check-badge">✓</span> Lepasan sijil, diploma dan ijazah.</li>
+            <li><span class="check-badge">✓</span> Golongan belia dan pencari pekerjaan.</li>
+            <li><span class="check-badge">✓</span> Penjawat awam dan pekerja sektor swasta.</li>
+            <li><span class="check-badge">✓</span> Individu yang ingin meningkatkan kelayakan akademik.</li>
+            <li><span class="check-badge">✓</span> Individu yang berminat mengikuti latihan kemahiran.</li>
+            <li><span class="check-badge">✓</span> Ibu bapa dan penjaga.</li>
+            <li><span class="check-badge">✓</span> Institusi pendidikan dan organisasi masyarakat.</li>
+            <li><span class="check-badge">✓</span> Individu yang berminat dengan pembelajaran sepanjang hayat.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PERKHIDMATAN KAMI ================= -->
+    <section class="about-section alt-bg" id="perkhidmatan">
+      <div class="container">
+        <div class="about-heading-center">
+          <h2 class="section-title centered">Perkhidmatan Kami</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num">1</span>
+            <h3>Direktori Institusi Pendidikan</h3>
+            <p>Menghimpunkan maklumat institusi pendidikan, lokasi, kemudahan dan program pengajian yang ditawarkan.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">2</span>
+            <h3>Maklumat Program Pengajian</h3>
+            <p>Menyediakan maklumat berkaitan program sijil, diploma, asasi, ijazah sarjana muda, sarjana, kedoktoran serta program latihan kemahiran dan profesional.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">3</span>
+            <h3>Perundingan Pendidikan</h3>
+            <p>Membantu bakal pelajar mengenal pasti program pengajian berdasarkan kelayakan akademik, minat, kemampuan kewangan dan aspirasi kerjaya.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">4</span>
+            <h3>Semakan Kelayakan</h3>
+            <p>Membantu calon membuat semakan awal kelayakan bagi program pengajian yang diminati.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">5</span>
+            <h3>Pengurusan Permohonan dan Pendaftaran</h3>
+            <p>Memudah cara urusan permohonan, penyerahan dokumen dan komunikasi antara bakal pelajar dengan institusi pendidikan.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">6</span>
+            <h3>Maklumat Pembiayaan Pendidikan</h3>
+            <p>Menyediakan panduan berkaitan PTPTN, biasiswa, bantuan kewangan, tajaan dan kemudahan pembiayaan pendidikan yang tersedia, tertakluk kepada kelayakan.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">7</span>
+            <h3>Panduan Pendidikan dan Kerjaya</h3>
+            <p>Menyediakan maklumat berkaitan laluan pengajian, pembangunan kemahiran, prospek pekerjaan dan peluang peningkatan kerjaya.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">8</span>
+            <h3>Kerjasama Institusi Pendidikan</h3>
+            <p>Menyediakan platform kepada institusi pendidikan untuk memperkenalkan program pengajian, memperluas capaian pemasaran dan membina jaringan kerjasama strategik.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NILAI TERAS KAMI (KPKB) ================= -->
+    <section class="about-section">
+      <div class="container">
+        <div class="about-heading-center">
+          <h2 class="section-title centered">Nilai Teras Kami</h2>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card">
+            <div class="value-letter">K</div>
+            <h3>K – Kesepaduan</h3>
+            <p>Menghubungkan pelbagai institusi dan pihak berkepentingan dalam satu ekosistem pendidikan.</p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-letter">P</div>
+            <h3>P – Pendidikan</h3>
+            <p>Menjadikan pendidikan sebagai asas pembangunan insan dan peningkatan taraf kehidupan.</p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-letter">K</div>
+            <h3>K – Kemajuan</h3>
+            <p>Menyokong pembangunan ilmu, kemahiran, kerjaya dan kemajuan masyarakat.</p>
+          </article>
+
+          <article class="value-card">
+            <div class="value-letter">B</div>
+            <h3>B – Bersama</h3>
+            <p>Membina kerjasama yang inklusif serta memberikan manfaat kepada semua pihak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KOMITMEN, KERJASAMA & KEDUDUKAN PPM ================= -->
+    <section class="about-section alt-bg">
+      <div class="container split-grid">
+        <article class="split-panel">
+          <h2 class="section-title">Komitmen Kami</h2>
+          <p class="section-subtitle">Pusat Pendidikan Malaysia komited untuk membangunkan Gerbang Pendidikan sebagai sebuah platform yang:</p>
+
+          <ul class="check-list about-check-list">
+            <li><span class="check-badge">✓</span> Terbuka dan inklusif kepada semua lapisan masyarakat.</li>
+            <li><span class="check-badge">✓</span> Mengutamakan ketepatan dan ketelusan maklumat.</li>
+            <li><span class="check-badge">✓</span> Menghormati kebebasan pelajar dalam memilih institusi pendidikan.</li>
+            <li><span class="check-badge">✓</span> Mengutamakan institusi yang berdaftar dengan pihak berkuasa berkaitan.</li>
+            <li><span class="check-badge">✓</span> Menggalakkan semakan status akreditasi program pengajian.</li>
+            <li><span class="check-badge">✓</span> Menjaga kerahsiaan dan keselamatan maklumat peribadi pengguna.</li>
+            <li><span class="check-badge">✓</span> Memberikan perkhidmatan secara profesional dan berintegriti.</li>
+          </ul>
+        </article>
+
+        <div class="about-vm-stack">
+          <article class="split-panel">
+            <h2 class="section-title">Jemputan Kerjasama</h2>
+            <div class="about-prose">
+              <p>
+                Pusat Pendidikan Malaysia mengalu-alukan penyertaan semua institusi pendidikan tinggi swasta, pusat latihan kemahiran, koperasi, agensi, organisasi masyarakat dan rakan industri untuk bersama-sama membangunkan ekosistem Gerbang Pendidikan.
+              </p>
+              <p>
+                Kami percaya bahawa melalui kesepaduan dan kerjasama strategik, peluang pendidikan dapat diperluas, akses maklumat dapat dipermudah dan lebih ramai individu dapat merealisasikan potensi diri masing-masing.
+              </p>
+            </div>
+          </article>
+
+          <article class="disclaimer-box">
+            <h3>Kedudukan dan Peranan PPM</h3>
+            <p>
+              Pusat Pendidikan Malaysia bukan sebuah institusi pengajian tinggi atau badan akreditasi, sebaliknya berperanan sebagai platform maklumat, penghubung, perundingan dan pemudah cara pendidikan.
+            </p>
+            <p>
+              Segala keputusan berkaitan kelayakan, tawaran kemasukan, yuran, pembiayaan, akreditasi dan penganugerahan kelayakan akademik adalah tertakluk kepada ketetapan institusi pendidikan serta pihak berkuasa berkaitan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOTTOM OFFICIAL BANNER ================= -->
+    <section class="cta-banner" id="hubungi-ppm">
+      <div class="cta-campus-bg" aria-hidden="true">
+        <img src="assets/images/campus-banner.svg" alt="" />
+        <div class="cta-campus-overlay"></div>
+      </div>
+      <div class="container cta-inner">
+        <div class="cta-cap-motif" aria-hidden="true">
+          <svg viewBox="0 0 80 68" fill="none">
+            <path d="M40 8L6 23L40 38L74 23L40 8Z" fill="#E6C265" fill-opacity="0.92"/>
+            <path d="M20 31V47C20 47 28 54 40 54C52 54 60 47 60 47V31" stroke="#F6DF9C" stroke-width="3" stroke-linecap="round"/>
+            <path d="M68 26V44" stroke="#E6C265" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="68" cy="47" r="3.5" fill="#E6C265"/>
+          </svg>
+        </div>
+
+        <div class="cta-copy">
+          <h2>PUSAT PENDIDIKAN MALAYSIA</h2>
+          <p><strong>Kesepaduan Pendidikan, Kemajuan Bersama</strong> — Satu Platform Pendidikan untuk Semua<br />
+          Di bawah pengurusan: <strong>Koperasi Peribumi Kelantan Berhad (KPKB)</strong> • No. Pendaftaran: <strong>202461501103</strong></p>
+        </div>
+
+        <div class="cta-actions">
+          <a href="index.html#daftar-minat" class="btn btn-gold btn-lg">
+            Daftar Sekarang <span class="btn-arrow">›</span>
+          </a>
+          <a href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            WhatsApp 012-304 1979
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 44 40" fill="none">
+              <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="#E6C265" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+              <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="#E6C265" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">ppm.edu.my</span>
+            <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mengenai Kami</h4>
+        <ul>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="index.html#rakan-ipts">Rakan IPTS</a></li>
+          <li><a href="uc-tati.html">UC TATI</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program</h4>
+        <ul>
+          <li><a href="index.html#program">Diploma</a></li>
+          <li><a href="index.html#program">Ijazah Sarjana Muda</a></li>
+          <li><a href="index.html#program">Asasi &amp; Foundation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="index.html#cara-memohon">Cara Memohon</a></li>
+          <li><a href="#perkhidmatan">Perkhidmatan Kami</a></li>
+          <li><a href="#hubungi-ppm">Hubungi Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="contact-list">
+          <li><span class="c-icon">📞</span><a href="tel:+60123041979">012-304 1979</a></li>
+          <li><span class="c-icon">🌐</span><a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a></li>
+          <li><span class="c-icon">📘</span><span>FB: Pusat Pendidikan Malaysia</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pengurusan</h4>
+        <p class="footer-coop">Koperasi Peribumi Kelantan Berhad (KPKB)<br /><small>No. Pendaftaran: 202461501103</small></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Pusat Pendidikan Malaysia (ppm.edu.my). Hak Cipta Terpelihara.</p>
+        <div class="footer-legal">
+          <a href="index.html">Laman Utama</a>
+          <span>|</span>
+          <a href="#top">Kembali ke Atas</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
