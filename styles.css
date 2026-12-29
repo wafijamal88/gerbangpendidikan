@@ -828,24 +828,9 @@ button {
 }
 
 .program-thumb {
-  position: relative;
   height: 118px;
   overflow: hidden;
   background: #dbe4f0;
-}
-
-.program-level-badge {
-  position: absolute;
-  top: 8px;
-  left: 8px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  background: rgba(10, 31, 63, 0.88);
-  color: #f6df9c;
-  backdrop-filter: blur(4px);
 }
 
 .program-thumb img {
@@ -868,11 +853,11 @@ button {
 
 .program-body h3 {
   margin: 0 0 10px;
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   font-weight: 800;
   color: var(--navy-900);
-  line-height: 1.32;
-  min-height: 44px;
+  line-height: 1.3;
+  min-height: 38px;
 }
 
 .program-meta {
