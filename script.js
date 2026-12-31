@@ -254,6 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <li><strong>University College TATI (UC TATI)</strong> — Teluk Kalong, Kemaman, Terengganu (<a href="uc-tati.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Info &amp; Program</a>)</li>
           <li><strong>Albukhary International University (AIU)</strong> — Alor Setar, Kedah Darul Aman (<a href="aiu.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Biasiswa &amp; Program</a>)</li>
           <li><strong>Kolej Bersepadu Nasional (NIC)</strong> — Program Diploma &amp; Wang Saku RM1,100/sem (<a href="nic.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat Info &amp; Program</a>)</li>
+          <li><strong>International College Imperia (ICI)</strong> — Subang Jaya, Selangor (<a href="ici.html" style="color:#0a1f3f;font-weight:700;text-decoration:underline;">Lihat 7 Program Diploma</a>)</li>
           <li><strong>UCSI College</strong> — Kuala Lumpur &amp; Sarawak</li>
           <li><strong>Multimedia University (MMU)</strong> — Cyberjaya &amp; Melaka</li>
           <li><strong>INTI International University &amp; Colleges</strong> — Nilai, Subang &amp; Pulau Pinang</li>

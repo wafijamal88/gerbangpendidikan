@@ -2947,3 +2947,139 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* ================= ICI INSTITUTION PAGE ================= */
+.ici-monogram-pill {
+  width: 66px;
+  height: 66px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+  color: #0e2850;
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--gold-400);
+  box-shadow: 0 10px 24px rgba(4, 14, 34, 0.28);
+  flex-shrink: 0;
+}
+
+.ici-programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ici-prog-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ici-prog-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(10, 31, 63, 0.1);
+}
+
+.ici-card-head {
+  background: linear-gradient(135deg, #0b2144 0%, #163b72 100%);
+  color: #ffffff;
+  padding: 18px 20px 16px;
+}
+
+.ici-card-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(229, 190, 99, 0.2);
+  border: 1px solid rgba(229, 190, 99, 0.45);
+  color: var(--gold-300);
+  font-family: var(--font-heading);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  margin-bottom: 8px;
+}
+
+.ici-card-head h3 {
+  margin: 0 0 3px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.ici-card-sub {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+  font-style: italic;
+}
+
+.ici-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.ici-detail-block strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  color: var(--navy-900);
+  margin-bottom: 3px;
+}
+
+.ici-detail-block p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-body);
+  line-height: 1.48;
+}
+
+.ici-career-list {
+  margin: 4px 0 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.8rem;
+  color: var(--text-body);
+}
+
+.ici-card-body .btn-gold-soft {
+  margin-top: auto;
+}
+
+.ici-posters-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.ici-posters-row .poster-frame-btn {
+  margin-top: 0;
+}
+
+@media (max-width: 1080px) {
+  .ici-programs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .ici-programs-grid,
+  .ici-posters-row {
+    grid-template-columns: 1fr;
+  }
+}

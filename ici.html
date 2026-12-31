@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICI — International College Imperia | Pusat Pendidikan Malaysia</title>
+  <meta name="description" content="Jom sambung pengajian 2027 di International College Imperia (ICI), Subang Jaya, Selangor. 7 program Diploma berorientasikan industri dalam bidang Pembinaan, Perniagaan, Hartanah, Kewangan, Sains Komputer, IT dan Kecerdasan Buatan (AI) melalui Pusat Pendidikan Malaysia (PPM)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Mona+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="ppm.edu.my Utama">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="url(#goldGrad)" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M11 17.5V26.5C11 26.5 15.5 30.5 22 30.5C28.5 30.5 33 26.5 33 26.5V17.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M38 14.5V22" stroke="#E6C265" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="38" cy="23.5" r="1.8" fill="#E6C265"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="3" y1="4" x2="41" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F5DC93"/>
+                <stop offset="1" stop-color="#C89B3C"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ppm.edu.my</span>
+          <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="tentang-kami.html" class="nav-link">Tentang Kami</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+            Program Pengajian
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="index.html#program">Semua Program</a>
+            <a href="#program-ici" data-ici-tab="Semua">7 Program Diploma ICI</a>
+            <a href="#program-ici" data-ici-tab="Pembinaan & Hartanah">Pembinaan, Perniagaan &amp; Hartanah</a>
+            <a href="#program-ici" data-ici-tab="Digital & Kewangan">Teknologi Digital, AI &amp; Kewangan</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link active dropdown-trigger" aria-expanded="false">
+            Institusi (IPTS)
+            <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <a href="uc-tati.html">University College TATI (UC TATI)</a>
+            <a href="aiu.html">Albukhary International University (AIU)</a>
+            <a href="nic.html">Kolej Bersepadu Nasional (NIC)</a>
+            <a href="ici.html" class="dropdown-active">International College Imperia (ICI)</a>
+            <a href="index.html#rakan-ipts">UCSI College</a>
+            <a href="index.html#rakan-ipts">Multimedia University (MMU)</a>
+            <a href="index.html#rakan-ipts">INTI International University</a>
+            <a href="index.html#rakan-ipts">Taylor's University</a>
+          </div>
+        </div>
+
+        <a href="index.html#cara-memohon" class="nav-link">Cara Memohon</a>
+        <a href="index.html#testimoni" class="nav-link">Testimoni</a>
+        <a href="#hubungi-ici" class="nav-link">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#daftar-ici" class="btn btn-gold btn-sm nav-cta">
+          <svg viewBox="0 0 18 18" fill="none"><path d="M9 9.5C11.0711 9.5 12.75 7.82107 12.75 5.75C12.75 3.67893 11.0711 2 9 2C6.92893 2 5.25 3.67893 5.25 5.75C5.25 7.82107 6.92893 9.5 9 9.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M3 15.5C3.55 12.85 5.95 11.5 9 11.5C12.05 11.5 14.45 12.85 15 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Daftar Minat
+        </a>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="tentang-kami.html" class="mobile-link">Tentang Kami</a>
+
+      <div class="mobile-dropdown">
+        <button type="button" class="mobile-link mobile-dropdown-trigger" aria-expanded="false">
+          <span>Program Pengajian</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="mobile-dropdown-menu" hidden>
+          <a href="index.html#program">Semua Program</a>
+          <a href="#program-ici" data-ici-tab="Semua">7 Program Diploma ICI</a>
+          <a href="#program-ici" data-ici-tab="Pembinaan & Hartanah">Pembinaan, Perniagaan &amp; Hartanah</a>
+          <a href="#program-ici" data-ici-tab="Digital & Kewangan">Teknologi Digital, AI &amp; Kewangan</a>
+        </div>
+      </div>
+
+      <div class="mobile-dropdown">
+        <button type="button" class="mobile-link mobile-dropdown-trigger" aria-expanded="false">
+          <span>Institusi (IPTS)</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="mobile-dropdown-menu" hidden>
+          <a href="uc-tati.html">University College TATI (UC TATI)</a>
+          <a href="aiu.html">Albukhary International University (AIU)</a>
+          <a href="nic.html">Kolej Bersepadu Nasional (NIC)</a>
+          <a href="ici.html" class="dropdown-active">International College Imperia (ICI)</a>
+          <a href="index.html#rakan-ipts">UCSI College</a>
+          <a href="index.html#rakan-ipts">Multimedia University (MMU)</a>
+          <a href="index.html#rakan-ipts">INTI International University</a>
+          <a href="index.html#rakan-ipts">Taylor's University</a>
+        </div>
+      </div>
+
+      <a href="#program-ici" class="mobile-link">Program Diploma ICI</a>
+      <a href="#kelebihan-ici" class="mobile-link">Kelebihan &amp; Kelayakan</a>
+      <a href="#hubungi-ici" class="mobile-link">Poster &amp; Maklumat</a>
+      <a href="#daftar-ici" class="btn btn-gold mobile-cta">Daftar Minat Sekarang!</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ICI HERO ================= -->
+    <section class="hero uctati-hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container uctati-hero-grid">
+        <div class="uctati-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="index.html#rakan-ipts">Institusi (IPTS)</a>
+            <span>›</span>
+            <strong>International College Imperia (ICI)</strong>
+          </nav>
+
+          <div class="uctati-brand-strip">
+            <div class="ici-monogram-pill" aria-hidden="true">ICI</div>
+            <div>
+              <div class="uctati-kicker">INTERNATIONAL COLLEGE IMPERIA (ICI)</div>
+              <div class="uctati-location">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M8 14C8 14 12.5 10 12.5 6.5C12.5 4.01 10.49 2 8 2C5.51 2 3.5 4.01 3.5 6.5C3.5 10 8 14 8 14Z" stroke="#E5BE63" stroke-width="1.4"/><circle cx="8" cy="6.5" r="1.6" stroke="#E5BE63" stroke-width="1.4"/></svg>
+                Lokasi Pengajian: Subang Jaya, Selangor
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-badge uctati-intake-badge">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M10 3L2 7L10 11L18 7L10 3Z" fill="#E8C367"/><path d="M5 9V14C5 14 7 16 10 16C13 16 15 14 15 14V9" stroke="#E8C367" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>JOM SAMBUNG PENGAJIAN 2027!</span>
+          </div>
+
+          <h1 class="hero-title uctati-title">
+            Bina Masa Depan di <span class="text-gold">International College Imperia (ICI)</span>
+          </h1>
+
+          <p class="hero-desc uctati-subtitle">
+            Pelbagai Program Diploma berorientasikan industri dalam bidang Pembinaan, Perniagaan, Hartanah, Kewangan, Sains Komputer, IT dan Kecerdasan Buatan (AI) bersesuaian dengan keperluan pasaran kerja masa kini.
+          </p>
+
+          <div class="uctati-eligibility-banner">
+            <span class="elig-icon" aria-hidden="true">🎓</span>
+            <span>Terbuka kepada lepasan <strong>SPM, STPM, Sijil Tahap 3, golongan bekerja</strong> &amp; kelayakan melalui <strong>APEL.A / APEL.C</strong>.</span>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#program-ici" class="btn btn-gold btn-lg">
+              Lihat 7 Program Diploma <span class="btn-arrow">›</span>
+            </a>
+            <a href="https://wa.me/60123041979?text=Saya%20berminat%20untuk%20memohon%20pengajian%20Diploma%20di%20International%20College%20Imperia%20(ICI)%20Sesi%202027" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+              WhatsApp 012-304 1979
+            </a>
+          </div>
+        </div>
+
+        <!-- ICI Registration Form Card -->
+        <aside class="hero-form-card" id="daftar-ici" aria-labelledby="iciFormTitle">
+          <div class="form-card-header">
+            <div class="form-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <rect x="6" y="5" width="16" height="22" rx="2.5" stroke="#0F294D" stroke-width="2" fill="#FFFDF7"/>
+                <path d="M10 11H18M10 15H18M10 19H14" stroke="#0F294D" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M21 15L26 10L28 12L23 17L20 18L21 15Z" fill="#D4A647" stroke="#0F294D" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h2 id="iciFormTitle">Daftar Minat Sekarang!</h2>
+              <p>Dapatkan khidmat penerangan program, semakan kelayakan &amp; bantuan permohonan ICI melalui PPM.</p>
+            </div>
+          </div>
+
+          <form id="iciForm" class="interest-form" novalidate>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 15C4 12.2 6.2 11 9 11C11.8 11 14 12.2 14.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <input type="text" id="iciName" placeholder="Nama Penuh *" required autocomplete="name" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M4.2 3.2H6.8L8 6.4L6.3 7.6C7.1 9.2 8.4 10.5 10 11.3L11.2 9.6L14.4 10.8V13.4C14.4 14.2 13.7 14.8 12.9 14.7C7.6 14.3 3.3 10 2.9 4.7C2.8 3.9 3.4 3.2 4.2 3.2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </span>
+              <input type="tel" id="iciPhone" placeholder="No. Telefon / WhatsApp (cth: 012-3041979) *" required autocomplete="tel" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M9 3L2 6.5L9 10L16 6.5L9 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.5 8V12.2C4.5 12.2 6.5 14 9 14C11.5 14 13.5 12.2 13.5 12.2V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="iciQual">
+                <option value="">Kelayakan Akademik</option>
+                <option value="SPM (Min. 3 Kepujian)">SPM (Min. 3 Kepujian)</option>
+                <option value="STPM (Min. 1 Gred C)">STPM (Min. 1 Gred C)</option>
+                <option value="Sijil Tahap 3 yang Diiktiraf">Sijil Tahap 3 yang Diiktiraf</option>
+                <option value="APEL.A / APEL.C (Golongan Bekerja)">APEL.A / APEL.C (Golongan Bekerja)</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><path d="M3 4.5H15M3 9H15M3 13.5H10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="iciProgram">
+                <option value="">Pilih Program Diploma ICI</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M9 5.5V9.2L11.5 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <select id="iciMode">
+                <option value="">Mod Pengajian Diminati</option>
+                <option value="Sepenuh Masa">Sepenuh Masa</option>
+                <option value="Separuh Masa">Separuh Masa (Golongan Bekerja)</option>
+              </select>
+            </div>
+
+            <div id="iciFormError" class="form-error" role="alert" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-gold btn-submit">
+              <svg viewBox="0 0 18 18" fill="none"><path d="M15.5 2.5L8.5 9.5M15.5 2.5L11 15.5L8.5 9.5L2.5 7L15.5 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              Hantar Permohonan ICI
+            </button>
+
+            <p class="form-privacy">
+              <svg viewBox="0 0 14 14" fill="none"><rect x="3" y="6.5" width="8" height="5.5" rx="1.2" stroke="currentColor" stroke-width="1.2"/><path d="M4.8 6.5V4.8C4.8 3.6 5.8 2.6 7 2.6C8.2 2.6 9.2 3.6 9.2 4.8V6.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              Dikendalikan oleh Pusat Pendidikan Malaysia (PPM) &amp; Koperasi Peribumi Kelantan Berhad.
+            </p>
+          </form>
+
+          <div id="iciFormSuccess" class="form-success" hidden>
+            <div class="success-badge">
+              <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" fill="#E8F8EF" stroke="#16A34A" stroke-width="2"/><path d="M8.5 14.5L12.2 18.2L19.5 10.5" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Permohonan Minat Direkodkan!</h3>
+            <p id="iciSuccessSummary"></p>
+            <div class="ref-box">
+              <span>No. Rujukan:</span>
+              <strong id="iciRefNumber">ICI-2027-1024</strong>
+            </div>
+            <div class="uctati-success-actions">
+              <a id="iciWaLink" href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Teruskan ke WhatsApp</a>
+              <button type="button" id="iciResetBtn" class="btn btn-outline-navy btn-sm">Mohon Lagi</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 7 PROGRAM DIPLOMA ICI ================= -->
+    <section class="uctati-programs-section" id="program-ici">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Program Diploma Ditawarkan di ICI</h2>
+            <p class="section-subtitle">Lengkap dengan tempoh pengajian, syarat kemasukan serta peluang kerjaya di Subang Jaya, Selangor.</p>
+          </div>
+          <div class="filter-pills" id="iciFilterPills">
+            <button type="button" class="filter-pill active" data-ici-filter="Semua">Semua (7)</button>
+            <button type="button" class="filter-pill" data-ici-filter="Pembinaan & Hartanah">Pembinaan, Perniagaan &amp; Hartanah (3)</button>
+            <button type="button" class="filter-pill" data-ici-filter="Digital & Kewangan">Teknologi Digital, AI &amp; Kewangan (4)</button>
+          </div>
+        </div>
+
+        <div class="ici-programs-grid" id="iciProgramsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= KELEBIHAN, SIAPA LAYAK & POSTER ================= -->
+    <section class="uctati-benefits-section" id="kelebihan-ici">
+      <div class="container uctati-benefits-grid">
+        <div class="about-vm-stack">
+          <article class="split-panel">
+            <span class="vm-pill dark">KELEBIHAN PENGAJIAN</span>
+            <h2 class="section-title aiu-panel-title">Kenapa Pilih International College Imperia?</h2>
+            <ul class="check-list about-check-list">
+              <li><span class="check-badge">✓</span> Program berorientasikan industri</li>
+              <li><span class="check-badge">✓</span> Tenaga pengajar berpengalaman</li>
+              <li><span class="check-badge">✓</span> Pembelajaran teori dan praktikal</li>
+              <li><span class="check-badge">✓</span> Latihan industri</li>
+              <li><span class="check-badge">✓</span> Pilihan separuh masa</li>
+              <li><span class="check-badge">✓</span> Kemudahan pembelajaran moden</li>
+              <li><span class="check-badge">✓</span> Peluang melanjutkan pengajian</li>
+              <li><span class="check-badge">✓</span> Prospek kerjaya luas dan berdaya saing dalam industri</li>
+            </ul>
+          </article>
+
+          <article class="split-panel">
+            <span class="vm-pill">SIAPA YANG BOLEH MEMOHON?</span>
+            <h2 class="section-title aiu-panel-title">Kelayakan Terbuka Kepada:</h2>
+            <ul class="check-list about-check-list">
+              <li><span class="check-badge">✓</span> Lepasan SPM dan STPM</li>
+              <li><span class="check-badge">✓</span> Pemegang sijil yang berkelayakan (termasuk laluan APEL.A / APEL.C)</li>
+              <li><span class="check-badge">✓</span> Golongan bekerja</li>
+              <li><span class="check-badge">✓</span> Usahawan dan kontraktor</li>
+              <li><span class="check-badge">✓</span> Individu yang berminat dalam industri hartanah, kewangan, teknologi digital dan AI</li>
+              <li><span class="check-badge">✓</span> Individu yang ingin meningkatkan kelayakan akademik</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 2 Posters & Official Details -->
+        <div class="split-panel uctati-poster-panel" id="hubungi-ici">
+          <h2 class="section-title">Poster &amp; Maklumat Rasmi ICI</h2>
+          <p class="section-subtitle">Klik mana-mana poster untuk paparan penuh.</p>
+
+          <div class="ici-posters-row">
+            <button type="button" class="poster-frame-btn ici-poster-btn" data-poster-src="assets/images/ici-poster-1.jpg" data-poster-alt="Poster Program Pembinaan, Perniagaan dan Hartanah ICI" aria-label="Besarkan poster pertama ICI">
+              <img src="assets/images/ici-poster-1.jpg" alt="Poster 1 International College Imperia (Pembinaan, Perniagaan & Hartanah)" />
+            </button>
+            <button type="button" class="poster-frame-btn ici-poster-btn" data-poster-src="assets/images/ici-poster-2.jpg" data-poster-alt="Poster Program Hartanah, Kewangan, Sains Komputer, IT dan AI ICI" aria-label="Besarkan poster kedua ICI">
+              <img src="assets/images/ici-poster-2.jpg" alt="Poster 2 International College Imperia (Kewangan Hartanah, CS, IT & AI)" />
+            </button>
+          </div>
+
+          <div class="uctati-contact-card">
+            <div class="uc-contact-row">
+              <strong>Lokasi Pengajian:</strong>
+              <span>Subang Jaya, Selangor</span>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Hubungi / WhatsApp:</strong>
+              <a href="tel:+60123041979">012-304 1979</a>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Portal Rasmi:</strong>
+              <a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a>
+            </div>
+            <div class="uc-contact-row">
+              <strong>Facebook:</strong>
+              <span>Pusat Pendidikan Malaysia</span>
+            </div>
+
+            <div class="uc-coop-box coop-with-logo">
+              <div class="coop-logo-thumb">
+                <img src="assets/images/logo-kpkb.png" alt="Logo Koperasi Peribumi Kelantan Berhad (KPKB)" />
+              </div>
+              <div class="coop-logo-text">
+                <strong>Koperasi Peribumi Kelantan Berhad</strong>
+                <span>No. Pendaftaran: <code>202461501103</code></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOTTOM CTA BANNER ================= -->
+    <section class="cta-banner">
+      <div class="cta-campus-bg" aria-hidden="true">
+        <img src="assets/images/campus-banner.svg" alt="" />
+        <div class="cta-campus-overlay"></div>
+      </div>
+      <div class="container cta-inner">
+        <div class="cta-cap-motif" aria-hidden="true">
+          <svg viewBox="0 0 80 68" fill="none">
+            <path d="M40 8L6 23L40 38L74 23L40 8Z" fill="#E6C265" fill-opacity="0.92"/>
+            <path d="M20 31V47C20 47 28 54 40 54C52 54 60 47 60 47V31" stroke="#F6DF9C" stroke-width="3" stroke-linecap="round"/>
+            <path d="M68 26V44" stroke="#E6C265" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="68" cy="47" r="3.5" fill="#E6C265"/>
+          </svg>
+        </div>
+
+        <div class="cta-copy">
+          <h2>Pendidikan Membuka Peluang, Kelayakan Membina Masa Depan.</h2>
+          <p>Dapatkan khidmat penerangan program, semakan kelayakan dan bantuan permohonan kemasukan ke ICI melalui Pusat Pendidikan Malaysia (PPM).</p>
+        </div>
+
+        <div class="cta-actions">
+          <a href="#daftar-ici" class="btn btn-gold btn-lg">
+            Daftar Minat Sekarang <span class="btn-arrow">›</span>
+          </a>
+          <a href="https://wa.me/60123041979" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            WhatsApp 012-304 1979
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 44 40" fill="none">
+              <path d="M22 4L3 13L22 22L41 13L22 4Z" fill="#E6C265" stroke="#F6DF9C" stroke-width="1.2" stroke-linejoin="round"/>
+              <path d="M5 24.5C9 23.2 15.5 24.2 22 27.5C28.5 24.2 35 23.2 39 24.5V34.5C33.5 32.5 27.5 33.2 22 36C16.5 33.2 10.5 32.5 5 34.5V24.5Z" fill="#0B1E3F" stroke="#E6C265" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">ppm.edu.my</span>
+            <span class="brand-sub">Pusat Pendidikan Malaysia</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mengenai Kami</h4>
+        <ul>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="uc-tati.html">UC TATI</a></li>
+          <li><a href="aiu.html">Albukhary (AIU)</a></li>
+          <li><a href="nic.html">NIC</a></li>
+          <li><a href="ici.html">Imperia (ICI)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program ICI</h4>
+        <ul>
+          <li><a href="#program-ici" data-ici-tab="Pembinaan & Hartanah">Pembinaan &amp; Hartanah (3)</a></li>
+          <li><a href="#program-ici" data-ici-tab="Digital & Kewangan">Digital, AI &amp; Kewangan (4)</a></li>
+          <li><a href="#kelebihan-ici">Kelebihan Pengajian</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="index.html#cara-memohon">Cara Memohon</a></li>
+          <li><a href="#daftar-ici">Semakan Kelayakan</a></li>
+          <li><a href="#hubungi-ici">Hubungi Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <ul class="contact-list">
+          <li><span class="c-icon">📞</span><a href="tel:+60123041979">012-304 1979</a></li>
+          <li><span class="c-icon">🌐</span><a href="https://gerbangpendidikan.my" target="_blank" rel="noopener noreferrer">www.gerbangpendidikan.my</a></li>
+          <li><span class="c-icon">📍</span><span>Subang Jaya, Selangor</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pengurusan</h4>
+        <div class="footer-coop-wrap">
+          <img src="assets/images/logo-kpkb.png" alt="Logo KPKB" class="footer-coop-logo" loading="lazy" />
+          <p class="footer-coop">Koperasi Peribumi Kelantan Berhad<br /><small>No. Pendaftaran: 202461501103</small></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Pusat Pendidikan Malaysia (ppm.edu.my). Hak Cipta Terpelihara.</p>
+        <div class="footer-legal">
+          <a href="index.html">Laman Utama</a>
+          <span>|</span>
+          <a href="#top">Kembali ke Atas</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Poster Lightbox Modal -->
+  <div class="modal-backdrop" id="iciPosterModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-poster-dialog" role="dialog" aria-modal="true" aria-label="Poster Rasmi ICI">
+      <button type="button" class="modal-close" id="closeIciPosterBtn" aria-label="Tutup">✕</button>
+      <img id="iciModalPosterImg" src="assets/images/ici-poster-1.jpg" alt="Poster Rasmi International College Imperia (ICI)" />
+    </div>
+  </div>
+
+  <script src="ici.js"></script>
+</body>
+</html>
