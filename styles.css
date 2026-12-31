@@ -2949,22 +2949,16 @@ button {
 }
 
 /* ================= ICI INSTITUTION PAGE ================= */
-.ici-monogram-pill {
-  width: 66px;
-  height: 66px;
-  border-radius: 14px;
-  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
-  color: #0e2850;
-  font-family: var(--font-heading);
-  font-size: 1.55rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid var(--gold-400);
-  box-shadow: 0 10px 24px rgba(4, 14, 34, 0.28);
-  flex-shrink: 0;
+.ici-logo-pill {
+  width: 112px;
+  height: 72px;
+  padding: 5px 8px;
+}
+
+.ici-logo-pill img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .ici-programs-grid {
